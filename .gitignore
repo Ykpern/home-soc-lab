@@ -1,0 +1,16 @@
+.env
+.env.*
+*.iso
+*.vdi
+*.vmdk
+*.vbox*
+*.ova
+*.evtx
+Sysmon*.exe
+*.msi
+*.log
+*.pem
+*.key
+*.p12
+wazuh-install-files.tar
+evidence/

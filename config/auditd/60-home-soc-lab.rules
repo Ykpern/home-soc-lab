@@ -1,0 +1,1 @@
+-a always,exit -F arch=b64 -S execve,execveat -F exe=/usr/bin/bash -F success=1 -k soclab_bash
